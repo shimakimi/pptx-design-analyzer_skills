@@ -1,0 +1,45 @@
+{
+  "expectations": [
+    {
+      "text": "all_8_sections_present",
+      "passed": true,
+      "evidence": "All 8 sections found"
+    },
+    {
+      "text": "color_codes_present",
+      "passed": true,
+      "evidence": "Found 10 unique codes"
+    },
+    {
+      "text": "font_name_explicitly_stated",
+      "passed": true,
+      "evidence": "Found: ['LINE Seed', 'Noto Sans', 'フォント']"
+    },
+    {
+      "text": "slide_count_mentioned",
+      "passed": true,
+      "evidence": "322 found"
+    },
+    {
+      "text": "problems_with_priority",
+      "passed": true,
+      "evidence": "Found: ['影響度', 'High']"
+    },
+    {
+      "text": "skill_blueprint_actionable",
+      "passed": true,
+      "evidence": "Blueprint keywords: ['スキル化ブループリント', 'ブループリント', 'デザイントークン', 'テンプレート']"
+    },
+    {
+      "text": "layout_pattern_count_stated",
+      "passed": true,
+      "evidence": "Pattern counts: ['11種', '11種', '5種', '129種', '129種', '3種', '129種']"
+    },
+    {
+      "text": "uses_analyze_script",
+      "passed": true,
+      "evidence": "Script or JSON reference found"
+    }
+  ],
+  "pass_rate": 1.0
+}

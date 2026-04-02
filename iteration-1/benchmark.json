@@ -1,0 +1,69 @@
+{
+  "skill_name": "pptx-design-analyzer",
+  "iteration": 1,
+  "configurations": [
+    {
+      "name": "with_skill",
+      "evals": [
+        {
+          "eval_id": "eval-1-full-analysis",
+          "pass_rate": 1.0,
+          "total_tokens": 34125,
+          "duration_seconds": 117.4
+        },
+        {
+          "eval_id": "eval-2-monetize-problems",
+          "pass_rate": 1.0,
+          "total_tokens": 36085,
+          "duration_seconds": 165.1
+        },
+        {
+          "eval_id": "eval-3-quick-palette",
+          "pass_rate": 1.0,
+          "total_tokens": 29492,
+          "duration_seconds": 34.1
+        }
+      ],
+      "summary": {
+        "mean_pass_rate": 1.0,
+        "mean_tokens": 33234,
+        "mean_duration_seconds": 105.5
+      }
+    },
+    {
+      "name": "without_skill",
+      "evals": [
+        {
+          "eval_id": "eval-1-full-analysis",
+          "pass_rate": 1.0,
+          "total_tokens": 29508,
+          "duration_seconds": 79.5
+        },
+        {
+          "eval_id": "eval-2-monetize-problems",
+          "pass_rate": 1.0,
+          "total_tokens": 39153,
+          "duration_seconds": 183.0
+        },
+        {
+          "eval_id": "eval-3-quick-palette",
+          "pass_rate": 1.0,
+          "total_tokens": 26036,
+          "duration_seconds": 15.1
+        }
+      ],
+      "summary": {
+        "mean_pass_rate": 1.0,
+        "mean_tokens": 31566,
+        "mean_duration_seconds": 92.5
+      }
+    }
+  ],
+  "analyst_notes": [
+    "全アサーションが with_skill / without_skill 両方で100%パス。アサーションの識別力が低い可能性がある。",
+    "Eval3（クイックパレット）は with_skill が34秒・without_skill が15秒。スキルの指示がレポート構造を丁寧にガイドした分、時間がかかった。",
+    "Eval2（マネタイズ問題）は両者とも165秒前後と長め。JSON解釈の深さが要因。",
+    "without_skillのEval3はセクションヘッダーが0（テーブルのみ）。スキル版は2セクション（カラー＋フォント）と構造的に上回っている。",
+    "質的差異：with_skill版は『スキル化ブループリント』『実装上の問題点』セクションが体系的。without_skill版はこれらを任意で含めるため、依頼文の表現次第で省略される。"
+  ]
+}

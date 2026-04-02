@@ -1,0 +1,27 @@
+{
+  "eval_id": 3,
+  "eval_name": "quick-palette-font",
+  "prompt": "このスライドのカラーパレットとフォント情報だけ素早く教えてください。\nファイル: C:\\Users\\imper\\Downloads\\配布教材01_共有用のコピー.pptx",
+  "assertions": [
+    {
+      "name": "hex_color_codes_present",
+      "description": "16進カラーコードが少なくとも3色以上含まれているか"
+    },
+    {
+      "name": "color_roles_described",
+      "description": "各色の役割（テキスト・アクセント・ボーダー・背景等）が説明されているか"
+    },
+    {
+      "name": "font_name_stated",
+      "description": "フォント名が具体的に記載されているか"
+    },
+    {
+      "name": "font_size_scale_mentioned",
+      "description": "フォントサイズの階層（タイトル・本文等の大きさ）が言及されているか"
+    },
+    {
+      "name": "concise_response",
+      "description": "ユーザーの「素早く」という要求に応えて、全8セクションではなくカラーとフォントに絞った簡潔な回答になっているか（セクション数が4以下）"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "expectations": [
+    {
+      "text": "hex_color_codes_present",
+      "passed": true,
+      "evidence": "8 unique hex codes"
+    },
+    {
+      "text": "color_roles_described",
+      "passed": true,
+      "evidence": "Role keywords: ['fill', 'border']"
+    },
+    {
+      "text": "font_name_stated",
+      "passed": true,
+      "evidence": "Found: ['LINE Seed', 'Noto Sans']"
+    },
+    {
+      "text": "font_size_scale_mentioned",
+      "passed": true,
+      "evidence": "Sizes: ['112pt', '77pt']"
+    },
+    {
+      "text": "concise_response",
+      "passed": true,
+      "evidence": "Section headers: 0 (pass if <=4)"
+    }
+  ],
+  "pass_rate": 1.0
+}

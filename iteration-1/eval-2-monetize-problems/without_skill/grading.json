@@ -1,0 +1,35 @@
+{
+  "expectations": [
+    {
+      "text": "font_license_risk_mentioned",
+      "passed": true,
+      "evidence": "Found: ['ライセンス', '再配布', '著作権']"
+    },
+    {
+      "text": "freeform_reproduction_problem",
+      "passed": true,
+      "evidence": "Found: ['フリーフォーム', 'ベジェ', '129']"
+    },
+    {
+      "text": "nonstandard_slide_size_problem",
+      "passed": true,
+      "evidence": "Found: ['20.0', '非標準', '座標', 'サイズ', '20インチ']"
+    },
+    {
+      "text": "legal_issues_mentioned",
+      "passed": true,
+      "evidence": "Found: ['著作権', '法的', '法', 'ライセンス', '商標']"
+    },
+    {
+      "text": "technical_issues_mentioned",
+      "passed": true,
+      "evidence": "Found: ['技術', 'コンテキスト', '自動', 'python']"
+    },
+    {
+      "text": "priority_ordering",
+      "passed": true,
+      "evidence": "Found: ['優先']"
+    }
+  ],
+  "pass_rate": 1.0
+}

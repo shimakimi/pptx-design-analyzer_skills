@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pptx-analyzer",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["C:/Users/imper/.claude/skills/pptx-design-analyzer-workspace/run_analysis_server.py"],
+      "port": 7823
+    }
+  ]
+}

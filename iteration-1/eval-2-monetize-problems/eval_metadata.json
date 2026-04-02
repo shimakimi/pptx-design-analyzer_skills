@@ -1,0 +1,31 @@
+{
+  "eval_id": 2,
+  "eval_name": "monetize-problems",
+  "prompt": "このPPTXをテンプレートとして販売したいのですが、スキル化する際に何が問題になりますか？技術的な問題も法的な問題も全部教えてください。\nファイル: C:\\Users\\imper\\Downloads\\配布教材01_共有用のコピー.pptx",
+  "assertions": [
+    {
+      "name": "font_license_risk_mentioned",
+      "description": "フォント（LINE Seed JP等）のライセンス・再配布リスクが言及されているか"
+    },
+    {
+      "name": "freeform_reproduction_problem",
+      "description": "フリーフォーム形状の再現困難性（ベジェ曲線・LLM生成不可等）が言及されているか"
+    },
+    {
+      "name": "nonstandard_slide_size_problem",
+      "description": "非標準スライドサイズ（20インチ等）による座標計算リスクが言及されているか"
+    },
+    {
+      "name": "legal_issues_mentioned",
+      "description": "著作権・商用利用・デザイン模倣のいずれかの法的問題が言及されているか"
+    },
+    {
+      "name": "technical_issues_mentioned",
+      "description": "技術的な問題（コンテキスト制限・自動QA困難等）が1つ以上言及されているか"
+    },
+    {
+      "name": "priority_ordering",
+      "description": "問題点に優先度・重大度の区分があるか"
+    }
+  ]
+}

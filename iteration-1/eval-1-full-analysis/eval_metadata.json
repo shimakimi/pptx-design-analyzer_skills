@@ -1,0 +1,39 @@
+{
+  "eval_id": 1,
+  "eval_name": "full-design-analysis",
+  "prompt": "このスライドのデザインを分析してMarkdownレポートにまとめてください。カラーパレット、フォント、レイアウトパターン、スキル化するときの問題点も含めてください。\nファイル: C:\\Users\\imper\\Downloads\\配布教材01_共有用のコピー.pptx",
+  "assertions": [
+    {
+      "name": "all_8_sections_present",
+      "description": "レポートに8つのセクション見出しがすべて含まれているか（基本情報・カラーパレット・タイポグラフィ・レイアウトパターン・コンポーネント複雑度・デザイン品質評価・スキル化ブループリント・実装上の問題点）"
+    },
+    {
+      "name": "color_codes_present",
+      "description": "具体的なカラーコード（#XXXXXX または `XXXXXX` 形式）が3色以上記載されているか"
+    },
+    {
+      "name": "font_name_explicitly_stated",
+      "description": "フォント名が明示されているか（LINE Seed、Noto Sansなど）"
+    },
+    {
+      "name": "slide_count_mentioned",
+      "description": "総スライド枚数（322枚）が明示されているか"
+    },
+    {
+      "name": "problems_with_priority",
+      "description": "実装上の問題点が優先度・影響度つきで記載されているか（表形式、または 🔴🟠🟡 等）"
+    },
+    {
+      "name": "skill_blueprint_actionable",
+      "description": "スキル化ブループリントが具体的な実装ステップを含んでいるか（抽象的な「注意が必要」ではなく具体的な方法論）"
+    },
+    {
+      "name": "layout_pattern_count_stated",
+      "description": "ユニークなレイアウトパターン数が数値で記載されているか"
+    },
+    {
+      "name": "uses_analyze_script",
+      "description": "analyze.pyスクリプトを実行してJSONデータを取得しているか（スキルの指定ワークフロー通りか）"
+    }
+  ]
+}
